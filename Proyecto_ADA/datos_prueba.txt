@@ -1,0 +1,180 @@
+Prueba 1
+
+6
+10 1 5
+20 6 10
+5 11 15
+30 16 20
+8 21 25
+15 26 30
+4
+MAX_RANGE 100 200
+MIN_RANGE 100 200
+SUM 100 200
+VALUE 150
+
+salida 1
+
+MAX_RANGE 100 200 = NO_EXISTE
+MIN_RANGE 100 200 = NO_EXISTE
+SUM 100 200 = 0
+VALUE 150 = NO_EXISTE
+
+###################################################
+prueba 2
+
+6
+10 1 5
+20 6 10
+5 11 15
+30 16 20
+8 21 25
+15 26 30
+10
+VALUE 3
+VALUE 12
+SUM 1 15
+SUM 10 25
+FREQUENCY 20
+FREQUENCY 100
+MAX_RANGE 1 30
+MIN_RANGE 1 30
+COUNT_RANGES
+VALUE 50
+
+salida 2
+
+VALUE 3 = 10
+VALUE 12 = 5
+SUM 1 15 = 175
+SUM 10 25 = 235
+FREQUENCY 20 = 5
+FREQUENCY 100 = 0
+MAX_RANGE 1 30 = 30
+MIN_RANGE 1 30 = 5
+COUNT_RANGES = 6
+VALUE 50 = NO_EXISTE
+
+###################################################
+prueba 3
+
+4
+7 1 10
+2 11 20
+9 21 30
+5 31 40
+8
+VALUE 25
+VALUE 5
+SUM 1 40
+FREQUENCY 9
+MAX_RANGE 1 40
+MIN_RANGE 1 40
+COUNT_RANGES
+VALUE 50
+
+salida 3
+
+VALUE 25 = 9
+VALUE 5 = 7
+SUM 1 40 = 230
+FREQUENCY 9 = 10
+MAX_RANGE 1 40 = 9
+MIN_RANGE 1 40 = 2
+COUNT_RANGES = 4
+VALUE 50 = NO_EXISTE
+
+##################################################
+prueba 4
+
+3
+100 1 100
+50 101 200
+25 201 300
+7
+VALUE 150
+SUM 50 250
+FREQUENCY 100
+FREQUENCY 75
+MAX_RANGE 1 300
+MIN_RANGE 1 300
+COUNT_RANGES
+
+salida 4
+
+VALUE 150 = 50
+SUM 50 250 = 11350
+FREQUENCY 100 = 100
+FREQUENCY 75 = 0
+MAX_RANGE 1 300 = 100
+MIN_RANGE 1 300 = 25
+COUNT_RANGES = 3
+
+##########################################################
+prueba 5 (rango unico)
+
+1
+7 1 100
+6
+VALUE 50
+SUM 1 100
+FREQUENCY 7
+MAX_RANGE 1 100
+MIN_RANGE 1 100
+COUNT_RANGES
+
+salida 5
+
+VALUE 50 = 7
+SUM 1 100 = 700
+FREQUENCY 7 = 100
+MAX_RANGE 1 100 = 7
+MIN_RANGE 1 100 = 7
+COUNT_RANGES = 1
+
+###################################################################
+prueba 6 (negativo)
+
+4
+-5 1 5
+10 6 10
+-2 11 15
+8 16 20
+7
+VALUE 3
+SUM 1 20
+FREQUENCY -5
+MAX_RANGE 1 20
+MIN_RANGE 1 20
+COUNT_RANGES
+VALUE 18
+
+salida 6
+
+VALUE 3 = -5
+SUM 1 20 = 55
+FREQUENCY -5 = 5
+MAX_RANGE 1 20 = 10
+MIN_RANGE 1 20 = -5
+COUNT_RANGES = 4
+VALUE 18 = 8
+
+###################################################################
+prueba 7 (update)
+
+3
+1 1 5
+3 6 10
+2 11 20
+4
+COUNT_RANGES
+UPDATE 4 15 7
+COUNT_RANGES
+VALUE 18
+
+salida 7
+
+COUNT_RANGES = 3
+UPDATE 4 15 7 = OK
+COUNT_RANGES = 3
+VALUE 18 = 2
