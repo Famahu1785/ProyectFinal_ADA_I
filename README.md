@@ -13,7 +13,7 @@ La solución está diseñada para trabajar eficientemente con dominios muy grand
 * Juan Cruz
 * Jhoan Fabricio
 * Samuel Ocampo
-* Rigo
+* Rigoberto Ospina
 
 ## Problema Resuelto
 
